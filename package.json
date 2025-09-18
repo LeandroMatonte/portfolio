@@ -11,10 +11,10 @@
 	},
 	"dependencies": {
 		"@lucide/astro": "^0.503.0",
-		"@tailwindcss/vite": "^4.1.7",
-		"astro": "^5.7.13",
-		"sharp": "^0.34.1",
-		"tailwindcss": "^4.1.7"
+		"@tailwindcss/vite": "^4.1.13",
+		"astro": "^5.13.8",
+		"sharp": "^0.34.4",
+		"tailwindcss": "^4.1.13"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "1.9.4"
