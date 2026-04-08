@@ -27,7 +27,7 @@ const { id, title, description, url, images, badges } = project;
 ---
 
 <Layout title="Portfolio de Leandro - Desarrollador Web con más de 4 años de experiencia">
-	<main class="mx-auto w-full max-w-[var(--max-width)] p-4">
+	<main class="mx-auto w-full max-w-(--max-width) p-4">
 		<article class="grid grid-cols-1 sm:grid-cols-[1fr_300px] gap-8">
 			<div class="order-2 sm:order-1">
 				{
@@ -53,7 +53,7 @@ const { id, title, description, url, images, badges } = project;
 					</div>
 					<p class="font-light text-lg text-pretty">{description}</p>
 					<a
-						class="font-medium px-4 py-2 hover:bg-(--color-accent-muted) rounded text-(--color-white) hover:text-(--color-accent) inline-flex items-center gap-2 mt-4"
+						class="font-medium px-4 py-2 hover:bg-(--color-accent-muted) rounded hover:text-(--color-accent) inline-flex items-center gap-2 mt-4"
 						href={url}
 						aria-label={`Ver proyecto ${title}`}
 						target="_blank"

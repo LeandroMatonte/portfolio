@@ -15,14 +15,14 @@ const { id, title, images, badges } = Astro.props;
 		transition:name={`project-image-${id}-0`}
 		loading="eager"
 	/>
-	<h2 class="text-xl font-medium mb-2 text-(--color-accent)" transition:name={`project-title-${id}`}>
+	<h2 class="text-xl font-medium mb-2" transition:name={`project-title-${id}`}>
 		{title}
 	</h2>
 	<div class="flex gap-2">
 		{badges.map((badge, index) => <Badge title={badge.title} id={`${index}-${id}`} />)}
 	</div>
 	<a
-		class="absolute inset-0 text-(--color-accent) hover:text-(--color-accent-light)"
+		class="absolute inset-0 hover:text-(--color-accent-light)"
 		href={`/proyectos/${id}`}
 		aria-label={`Ver proyecto ${title}`}></a>
 </article>

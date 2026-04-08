@@ -9,7 +9,7 @@ import Projects from "../components/Projects.astro";
 const experience = [
 	{
 		active: true,
-		title: "SODIO",
+		title: "Sodio",
 		description: "Desarrollador Fullstack",
 		date: "2021 - Actualidad",
 	},
@@ -23,10 +23,10 @@ const experience = [
 
 const schooling = [
 	{
-		active: true,
+		active: false,
 		title: "Dickens",
 		description: "English for life Intermediate",
-		date: "2025 - Actualidad",
+		date: "2025",
 	},
 	{
 		active: false,
@@ -50,7 +50,7 @@ const schooling = [
 ---
 
 <Layout title="Portfolio de Leandro - Desarrollador Web con más de 4 años de experiencia">
-	<main class="m-auto w-full max-w-[var(--max-width)] p-4">
+	<main class="m-auto w-full max-w-(--max-width) p-4">
 		<Header />
 		<Timeline title="Experiencia" list={experience} />
 		<Projects />
